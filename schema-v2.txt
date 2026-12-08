@@ -382,4 +382,4 @@ grant execute on function public.bootstrap_manager(text,text,text), public.synth
   public.record_payment(uuid,integer,text,text,text), public.renew_car(uuid), public.set_car_price(uuid,integer),
   public.delete_car(uuid), public.reset_garage(), public.save_settings(text,integer), public.export_month(date,date),
   public.change_phone(uuid,text), public.set_password(uuid,text), public.set_my_password(text),
-  public.remove_employee(uuid) to authenticated;
+  public.remove_employee(uuid), public.is_staff(), public.is_manager(), public.has_perm(text) to authenticated;
