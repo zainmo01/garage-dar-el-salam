@@ -1,0 +1,21 @@
+-- garage: one-time cleanup + reset fix + table privileges
+-- run once, after the manager account exists.
+
+-- 1) test rows only: logged before your account existed AND not written by a current account
+delete from public.activity
+ where at < (select min(created_at) from public.employees)
+   and (actor_id is null or actor_id not in (select user_id from public.employees));
+
+-- 2) reset_garage: the delete needs a WHERE or the project refuses it (21000)
+create or replace function public.reset_garage() returns void
+language plpgsql security definer set search_path = public, pg_temp as $$
+begin
+  if not public.is_manager() then raise exception 'not_allowed'; end if;
+  delete from public.cars where true;
+  insert into public.activity (actor_id, actor_name, action, detail)
+  values (auth.uid(), coalesce((select name from public.employees where user_id = auth.uid()), 'manager'), 'reset', '{}'::jsonb);
+end $$;
+
+-- 3) table privileges the app needs to read and write
+grant select, insert, update, delete on public.employees, public.cars, public.payments, public.activity, public.settings to authenticated;
+grant usage, select on all sequences in schema public to authenticated;
