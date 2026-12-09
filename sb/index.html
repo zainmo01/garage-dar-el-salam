@@ -7,10 +7,27 @@
 <meta name="robots" content="noindex" />
 <meta name="description" content="جراج دار السلام - نسخة السيرفر (Supabase)" />
 <title>جراج دار السلام — نسخة السيرفر</title>
-<link rel="stylesheet" href="./app.css?v=u1" />
+<link rel="stylesheet" href="./app.css?v=u2" />
 </head>
 <body>
 <div id="root"></div>
-<script src="./app.js?v=u1"></script>
+<script src="./app.js?v=u2"></script>
+<script>
+(function(){
+  var tries = 0;
+  var timer = setInterval(function(){
+    var root = document.getElementById('root');
+    if (!root) return;
+    if (root.innerHTML.trim() !== '') { clearInterval(timer); return; }
+    if (++tries < 14) return;
+    clearInterval(timer);
+    root.innerHTML = '<div style="max-width:420px;margin:60px auto;padding:20px;background:#fbf7ee;border:1px solid #d9c9ad;font-family:Tahoma,sans-serif;direction:rtl;text-align:right;color:#2f2a24">'
+      + '<div style="font-size:16px;font-weight:bold;margin-bottom:8px">التطبيق مش قادر يفتح على المتصفح ده</div>'
+      + '<div style="font-size:13px;line-height:1.9;color:#7d7365">حدّث كروم لأحدث إصدار، أو افتح اللينك من متصفح تاني على نفس الجهاز، وبعدين اضغط تحديث.</div>'
+      + '<button onclick="location.reload()" style="margin-top:14px;width:100%;height:44px;background:#b0522f;color:#fff8f2;border:0;font-family:inherit;font-size:14px;font-weight:bold;cursor:pointer;border-radius:0">تحديث</button>'
+      + '</div>';
+  }, 500);
+})();
+</script>
 </body>
 </html>
