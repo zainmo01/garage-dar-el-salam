@@ -307,3 +307,8 @@ html,body{-webkit-tap-highlight-color:transparent}
 .g-perm{background:#f5f6fb;border-color:var(--g-line-2);color:var(--g-ink2)}
 .g-perm.is-on{background:var(--g-accent);border-color:var(--g-accent);color:#fff}
 .g-rprev{background:#fff;border-color:var(--g-line)}
+
+/* ---------- v6: sticky header (brand + greeting) ---------- */
+.g-hdr{position:sticky;top:0;z-index:20;background:var(--g-paper);margin-inline:-40px;padding-inline:40px;box-shadow:0 -44px 0 0 var(--g-paper)}
+.g-top{margin:0 0 12px}
+@media (min-width:900px){.g-top{margin-bottom:16px}}
