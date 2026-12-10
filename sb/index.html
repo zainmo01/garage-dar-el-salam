@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<meta name="theme-color" content="#f1e8d6" />
+<meta name="theme-color" content="#faf9fe" />
 <meta name="robots" content="noindex" />
 <meta name="description" content="جراج دار السلام - نسخة السيرفر (Supabase)" />
 <title>جراج دار السلام — نسخة السيرفر</title>
-<link rel="stylesheet" href="./app.css?v=u11" />
+<link rel="stylesheet" href="./app.css?v=u12" />
 </head>
 <body>
 <div id="root"></div>
@@ -27,6 +27,26 @@
       + '<button onclick="location.reload()" style="margin-top:14px;width:100%;height:44px;background:#b0522f;color:#fff8f2;border:0;font-family:inherit;font-size:14px;font-weight:bold;cursor:pointer;border-radius:0">تحديث</button>'
       + '</div>';
   }, 500);
+})();
+</script>
+<script>
+(function(){
+  var SEL = 'button,.g-row,.g-followrow,.g-tile,.g-linkcard,.g-actcard,.g-pill';
+  document.addEventListener('pointerdown', function(e){
+    var el = e.target && e.target.closest ? e.target.closest(SEL) : null;
+    if (!el || el.disabled || el.classList.contains('is-press')) return;
+    el.classList.add('is-press');
+    var off = function(){
+      el.classList.remove('is-press');
+      el.removeEventListener('pointerup', off);
+      el.removeEventListener('pointercancel', off);
+      el.removeEventListener('pointerleave', off);
+    };
+    el.addEventListener('pointerup', off);
+    el.addEventListener('pointercancel', off);
+    el.addEventListener('pointerleave', off);
+    setTimeout(off, 450);
+  }, {passive:true});
 })();
 </script>
 </body>
