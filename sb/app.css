@@ -85,3 +85,6 @@
 .g-footerbar{padding:16px 76px}
 .g-foot{padding:16px 76px 26px}
 }
+
+/* neutral status badge (was yellow-green) */
+.g-badge.is-ok{background:#eee3cd;color:#5f5648}
