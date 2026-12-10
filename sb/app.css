@@ -300,3 +300,10 @@ body{background:#faf9fe}
 .g-scroll{animation:g-screen-in .16s cubic-bezier(.22,.61,.36,1) both}
 @keyframes g-screen-in{from{opacity:.2;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
 html,body{-webkit-tap-highlight-color:transparent}
+/* press feedback driven by the delegated pointerdown listener (touch Chrome does not always apply :active) */
+.is-press{background-color:rgba(27,50,94,.10)}
+.g-navbtn.is-on.is-press,.g-pill.is-on.is-press,.g-btn.is-primary.is-press{background-color:#152b50}
+.g-tile.is-press,.g-linkcard.is-press,.g-actcard.is-press,.g-row.is-press,.g-followrow.is-press,.g-fab.is-press{transform:scale(.985)}
+.g-perm{background:#f5f6fb;border-color:var(--g-line-2);color:var(--g-ink2)}
+.g-perm.is-on{background:var(--g-accent);border-color:var(--g-accent);color:#fff}
+.g-rprev{background:#fff;border-color:var(--g-line)}
