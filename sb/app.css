@@ -312,3 +312,14 @@ html,body{-webkit-tap-highlight-color:transparent}
 .g-hdr{position:sticky;top:0;z-index:20;background:var(--g-paper);margin-inline:-40px;padding-inline:40px;box-shadow:0 -44px 0 0 var(--g-paper)}
 .g-top{margin:0 0 12px}
 @media (min-width:900px){.g-top{margin-bottom:16px}}
+
+/* ---------- v7: opaque pinned header, stronger screen transition, navy splash, logo without tile ---------- */
+.g-logo{background:transparent;color:var(--g-accent);border-radius:0}
+.g-hdr{background:#faf9fe;background:var(--g-paper,#faf9fe);z-index:999;isolation:isolate;transform:translateZ(0);box-shadow:none}
+.g-hdr::before{content:"";position:absolute;left:0;right:0;bottom:100%;height:80px;background:inherit;z-index:-1}
+.g-scroll{animation:none}
+.g-body{animation:g-screen-in .3s cubic-bezier(.22,.61,.36,1) both}
+@keyframes g-screen-in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+@media (prefers-reduced-motion:reduce){.g-body{animation:none}}
+.g-scroll > .g-empty:only-child::before{content:"";position:absolute;left:50%;top:50%;width:160px;height:84px;margin:-42px 0 0 -80px;background-image:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='84' viewBox='0 0 160 84'><path d='M78 40 H18 V70 H78' fill='none' stroke='%23c3cee4' stroke-width='2'/><path d='M6 70 H154' stroke='%23dde3f0' stroke-width='2'/></svg>");background-repeat:no-repeat;background-size:160px 84px;transform:scale(1.25)}
+.g-scroll > .g-empty:only-child::after{content:"";position:absolute;left:50%;top:50%;width:52px;height:24px;margin:2px 0 0 -60px;background-image:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='52' height='24' viewBox='0 0 52 24'><path d='M2 19 h48 v-5 h-9 l-6 -6 h-18 l-6 6 h-9 z' fill='%231b325e'/><circle cx='13' cy='19' r='3' fill='%2312141a'/><circle cx='39' cy='19' r='3' fill='%2312141a'/></svg>");background-repeat:no-repeat;background-size:52px 24px;animation:g-park 1.6s cubic-bezier(.22,.61,.36,1) .2s 1 forwards}
