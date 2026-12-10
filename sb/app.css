@@ -238,7 +238,7 @@ body{background:#faf9fe}
 .g-money{background:linear-gradient(135deg,#182e5f 0%,#2a4a80 100%)}
 .g-btn.is-primary{background:var(--g-accent);border-color:var(--g-accent)}
 .g-pill.is-on{background:var(--g-accent);border-color:var(--g-accent)}
-.g-barfill{background:linear-gradient(90deg,#2a4a80,#1b325e)}
+.g-barfill{background:#1b325e}
 /* ---------- bottom bar: reference style 06 ---------- */
 .g-nav{position:relative;isolation:isolate;flex:0 0 auto;display:flex;align-items:center;justify-content:space-between;gap:0;width:100%;max-width:none;margin:0;padding:9px 6px calc(9px + env(safe-area-inset-bottom,0px));background:transparent;border:0;border-radius:20px 20px 0 0;box-shadow:none}
 .g-nav:before{content:"";position:absolute;inset:0;z-index:0;background:#fff;border-radius:20px 20px 0 0;box-shadow:0 -1px 0 rgba(15,23,42,.04),0 -10px 26px rgba(15,23,42,.07);-webkit-mask:radial-gradient(circle 32px at 50% 9px,transparent 31.5px,#000 32px);mask:radial-gradient(circle 32px at 50% 9px,transparent 31.5px,#000 32px)}
