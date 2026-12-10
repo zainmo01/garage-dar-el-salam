@@ -282,3 +282,21 @@ body{background:#faf9fe}
 .g-navlb{font-size:10px}
 .g-fab{width:54px;height:54px}
 }
+
+/* ===================== THEME v5 · screen transition + press states, no browser blue ===================== */
+.g-root,.g-root *{-webkit-tap-highlight-color:transparent}
+.g-root button{-webkit-appearance:none;appearance:none}
+.g-root button:focus,.g-root a:focus{outline:none}
+.g-root button:focus-visible,.g-root a:focus-visible{outline:2px solid #1b325e;outline-offset:2px}
+.g-root input:focus,.g-root select:focus,.g-root textarea:focus{outline:none;border-color:#1b325e}
+.g-scroll{animation:g-screen-in .17s cubic-bezier(.22,.61,.36,1) both}
+@keyframes g-screen-in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+@media (prefers-reduced-motion:reduce){.g-scroll{animation:none}}
+.g-navbtn,.g-tile,.g-linkcard,.g-actcard,.g-pill,.g-fab,.g-row,.g-followrow{transition:transform .09s ease-out,background-color .12s ease-out,color .12s ease-out}
+.g-navbtn:active{background:rgba(27,50,94,.10)}
+.g-navbtn.is-on:active{background:#152b50}
+.g-fab:active{transform:scale(.95)}
+.g-tile:active,.g-linkcard:active,.g-actcard:active,.g-pill:active,.g-row:active,.g-followrow:active{transform:scale(.985)}
+.g-scroll{animation:g-screen-in .16s cubic-bezier(.22,.61,.36,1) both}
+@keyframes g-screen-in{from{opacity:.2;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+html,body{-webkit-tap-highlight-color:transparent}
