@@ -258,3 +258,27 @@ body{background:#faf9fe}
 .g-fab{width:48px;height:48px;margin-top:-24px}
 .g-nav:before{-webkit-mask:radial-gradient(circle 30px at 50% 9px,transparent 29.5px,#000 30px);mask:radial-gradient(circle 30px at 50% 9px,transparent 29.5px,#000 30px)}
 }
+
+/* ===================== THEME v4 · bottom bar rebuilt to the mockup (variant A) ===================== */
+.g-nav{display:flex;align-items:center;gap:10px;width:auto;max-width:none;margin:8px 12px 12px;padding:0;background:transparent;border:0;border-radius:0;box-shadow:none;isolation:auto}
+.g-nav:before{content:none;display:none}
+.g-pillbar{flex:1 1 auto;display:flex;align-items:center;gap:2px;min-width:0;height:58px;padding:5px;background:#efeff1;border:1px solid #e3e4e8;border-radius:999px;box-shadow:0 1px 2px rgba(15,23,42,.05),0 6px 18px rgba(15,23,42,.06)}
+.g-navbtn{flex:1 1 0;display:flex;flex-direction:row;align-items:center;justify-content:center;gap:6px;height:100%;min-width:0;padding:0;background:none;border:0;color:#7f8492;font-family:inherit;font-size:11px;font-weight:700;cursor:pointer;border-radius:999px}
+.g-navbtn svg{width:22px;height:22px;flex:0 0 auto}
+.g-navbtn.is-on{flex:0 0 auto;padding:0 14px;background:#1b325e;color:#fff;box-shadow:0 4px 10px rgba(27,50,94,.22)}
+.g-navbtn.is-on svg{stroke-width:2.1}
+.g-navlb{font-size:11px;font-weight:inherit;line-height:1.2;white-space:nowrap}
+.g-navbtn:not(.is-on) .g-navlb{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
+.g-fab{position:relative;flex:0 0 auto;width:60px;height:60px;border-radius:50%;background:#1b325e;border:0;color:#fff;display:grid;place-items:center;margin:0;box-shadow:0 6px 16px rgba(27,50,94,.24);cursor:pointer;font-family:inherit}
+.g-fab svg{width:24px;height:24px}
+@media (min-width:900px){
+.g-nav{max-width:620px;margin:10px auto 14px}
+}
+@media (max-width:380px){
+.g-nav{gap:8px;margin:6px 10px 10px}
+.g-pillbar{height:54px}
+.g-navbtn svg{width:20px;height:20px}
+.g-navbtn.is-on{padding:0 11px}
+.g-navlb{font-size:10px}
+.g-fab{width:54px;height:54px}
+}
