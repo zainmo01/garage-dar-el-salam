@@ -95,3 +95,7 @@
 .g-scroll > .g-empty:only-child::after{content:"";position:absolute;left:50%;top:50%;width:52px;height:24px;margin:2px 0 0 -60px;background-image:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='52' height='24' viewBox='0 0 52 24'><path d='M2 19 h48 v-5 h-9 l-6 -6 h-18 l-6 6 h-9 z' fill='%23b0522f'/><circle cx='13' cy='19' r='3' fill='%232f2a24'/><circle cx='39' cy='19' r='3' fill='%232f2a24'/></svg>");background-repeat:no-repeat;background-size:52px 24px;animation:g-park 1.6s cubic-bezier(.22,.61,.36,1) .2s 1 forwards}
 @keyframes g-park{from{transform:translateX(150px) scale(1.25)}to{transform:translateX(0) scale(1.25)}}
 @media (prefers-reduced-motion:reduce){.g-scroll > .g-empty:only-child::after{animation:none;transform:scale(1.25)}}
+
+/* one flat paper tone across the page - no band or seam between app and page */
+body{background:#f1e8d6}
+.g-phone{background:transparent}
