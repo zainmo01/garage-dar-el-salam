@@ -332,3 +332,8 @@ html,body{-webkit-tap-highlight-color:transparent}
 .g-hleft,.g-hright{gap:14px}
 .g-scroll .g-foot{max-width:none;margin:18px 0 6px;padding:0 2px;text-align:right;color:var(--g-ink2);font-size:10.5px;line-height:1.9}
 @media (min-width:900px){.g-home{gap:22px 18px}.g-hleft,.g-hright{gap:16px}}
+
+/* ---------- v9: نوع المركبة (عربية / موتوسيكل) ---------- */
+.g-chip.is-big{padding:11px 18px;font-size:12.5px}
+.g-chip.is-mini{padding:5px 9px;font-size:10.5px}
+.g-chips.is-type{padding:8px 0 0;gap:8px}
